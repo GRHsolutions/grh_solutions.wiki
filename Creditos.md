@@ -1,4 +1,4 @@
-# Integrantes del proyecto:
+# Integrantes del proyecto
 * Juan Sebastian Rodriguez Diaz
 * Miguel Andres Ballesteros Flores
 * Deiby Santiago Forero Forero
