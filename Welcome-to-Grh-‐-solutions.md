@@ -26,4 +26,4 @@ Diseñar e implementar un sistema centralizado para la gestión de recursos huma
 * Conocimientos básicos en el manejo de MongoDB, incluyendo la instalación de librerías.
 
 # Enlaces:
-[* Trabajo de investigacion](https://docs.google.com/document/d/1sEbvnJ31anT5_IG4GuYJfjUvXQbjjM3b/edit?usp=sharing&ouid=102650444634135544526&rtpof=true&sd=true)
+* [Trabajo de investigacion](https://docs.google.com/document/d/1sEbvnJ31anT5_IG4GuYJfjUvXQbjjM3b/edit?usp=sharing&ouid=102650444634135544526&rtpof=true&sd=true)
