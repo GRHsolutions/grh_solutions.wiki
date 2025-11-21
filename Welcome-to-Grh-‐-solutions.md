@@ -27,3 +27,6 @@ Diseñar e implementar un sistema centralizado para la gestión de recursos huma
 
 # Enlaces:
 * [Trabajo de investigacion](https://docs.google.com/document/d/1sEbvnJ31anT5_IG4GuYJfjUvXQbjjM3b/edit?usp=sharing&ouid=102650444634135544526&rtpof=true&sd=true)
+* [Mock Ups](https://drive.google.com/drive/folders/1hTcXY8BY1DQPrsQRyg78ypd_K018p68f?usp=sharing)
+* [Documento técnico de desarrollo](https://docs.google.com/document/d/1wKs1OSaBsVaGZN7IK86B0-sBkk8JH8RTRcIyIB-k0Ug/edit?usp=sharing)
+* [Formato del proyecto}(https://docs.google.com/document/d/139StdY6kmUUfstVbMARUEaMPGsJSoBWH/edit?usp=sharing&ouid=102650444634135544526&rtpof=true&sd=true)
